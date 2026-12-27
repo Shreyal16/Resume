@@ -32,7 +32,7 @@ export const portfolioData = {
     role: "Computer Science Engineering Student",
     tagline: "Aspiring Software Developer & AI/ML Builder",
     location: "[Your City, Country]",
-    email: "your.email@example.com",
+    email: "shreyal.jain0910@gmail.com",
     // Optional profile photo path inside `public/` (e.g., "/images/profile/avatar.jpg").
     // Leave empty ("") to render the editorial monogram & focus frame in the Hero.
     profileImage: "/images/profile/selfimage.jpg",
@@ -44,7 +44,7 @@ export const portfolioData = {
     },
     social: {
       github: "https://github.com/Shreyal16", // e.g., "https://github.com/yourusername"
-      linkedin: "", // e.g., "https://linkedin.com/in/yourusername"
+      linkedin: "https://www.linkedin.com/in/shreyal-jain-00916442b/", // e.g., "https://linkedin.com/in/yourusername"
       x: "", // Optional: "https://x.com/yourusername"
     },
   },
@@ -73,7 +73,7 @@ export const portfolioData = {
   // --------------------------------------------------------------------------
   hero: {
     eyebrow: "Computer Science Engineering Student",
-    headline: "Building intelligent digital experiences through",
+    headline: "Building Real-World working Applications through",
     headlineAccent: "code, data & creativity.",
     description:
       "I design and engineer full-stack web applications, machine learning pipelines, and practical AI systems—turning complex technical problems into clean, human-centered software.",
@@ -88,9 +88,9 @@ export const portfolioData = {
     editorialFrame: {
       label: "Current Focus",
       focusAreas: [
-        { title: "Full-Stack Engineering", detail: "Next.js, React, Node.js, Django" },
         { title: "Machine Learning & CV", detail: "Scikit-learn, Python, Vision" },
         { title: "Generative AI & RAG", detail: "LLMs, Retrieval Pipelines" },
+        { title: "Full-Stack Engineering", detail: "Next.js, React, Node.js" },
       ],
       degreeBadge: "B.Tech CSE",
     },
@@ -104,7 +104,7 @@ export const portfolioData = {
     heading: "Engineering with curiosity, clarity, and purpose.",
     paragraphs: [
       "I am a Computer Science and Engineering undergraduate passionate about building software that is both technically sound and genuinely useful. My work sits at the intersection of modern web development, data science, and applied artificial intelligence.",
-      "When approaching a new problem, I focus on understanding the fundamentals first—breaking down ambiguous requirements into clean architectures, testable components, and measurable outcomes. Whether it is designing a responsive user interface or training a computer vision pipeline, I care deeply about craftsmanship and maintainability.",
+      "When approaching a new problem, I focus on understanding the fundamentals first—breaking down ambiguous requirements into clean architectures, testable components, and measurable outcomes.",
       "Right now, I am exploring Retrieval-Augmented Generation (RAG) architectures, full-stack Next.js patterns, and real-world machine learning systems while preparing for software engineering and AI/ML opportunities.",
     ],
     pillars: [
@@ -118,7 +118,7 @@ export const portfolioData = {
       },
       {
         title: "Continuous Learning",
-        description: "Strengthening core CS fundamentals alongside modern frameworks, tooling, and system design.",
+        description: "Strengthening core CS fundamentals, modern frameworks, tooling, and system design.",
       },
     ],
   },
@@ -150,25 +150,26 @@ export const portfolioData = {
 
       // Frontend Development
       { name: "React", category: "Frontend Development", iconKey: "react", level: "Experienced" },
-      { name: "Next.js", category: "Frontend Development", iconKey: "nextjs", level: "Familiar" },
+      { name: "Next.js", category: "Frontend Development", iconKey: "nextjs", level: "Experienced" },
       { name: "Tailwind CSS", category: "Frontend Development", iconKey: "tailwindcss", level: "Experienced" },
 
       // Backend Development
-      { name: "Node.js", category: "Backend Development", iconKey: "nodejs", level: "Familiar" },
-      { name: "Express.js", category: "Backend Development", iconKey: "express", level: "Familiar" },
-      { name: "Django", category: "Backend Development", iconKey: "django", level: "Familiar" },
-      { name: "REST APIs", category: "Backend Development", iconKey: "restapi", level: "Familiar" },
+      { name: "Node.js", category: "Backend Development", iconKey: "nodejs", level: "Experienced" },
+      { name: "Express.js", category: "Backend Development", iconKey: "express", level: "Experienced" },
+      { name: "Django", category: "Backend Development", iconKey: "django", level: "Experienced" },
+      { name: "REST APIs", category: "Backend Development", iconKey: "restapi", level: "Experienced" },
 
       // Databases
-      { name: "MongoDB", category: "Databases", iconKey: "mongodb", level: "Familiar" },
+      { name: "MongoDB", category: "Databases", iconKey: "mongodb", level: "Experienced" },
+      { name: "AWS", category: "Databases", iconKey: "aws", level: "Experienced" },
 
       // Data Science & Machine Learning
-      { name: "NumPy", category: "Data Science & Machine Learning", iconKey: "numpy", level: "Familiar" },
-      { name: "Pandas", category: "Data Science & Machine Learning", iconKey: "pandas", level: "Familiar" },
-      { name: "Matplotlib", category: "Data Science & Machine Learning", iconKey: "matplotlib", level: "Familiar" },
-      { name: "Seaborn", category: "Data Science & Machine Learning", iconKey: "seaborn", level: "Familiar" },
-      { name: "Scikit-learn", category: "Data Science & Machine Learning", iconKey: "scikitlearn", level: "Familiar" },
-      { name: "Machine Learning", category: "Data Science & Machine Learning", iconKey: "ml", level: "Learning" },
+      { name: "NumPy", category: "Data Science & Machine Learning", iconKey: "numpy", level: "Experienced" },
+      { name: "Pandas", category: "Data Science & Machine Learning", iconKey: "pandas", level: "Experienced" },
+      { name: "Matplotlib", category: "Data Science & Machine Learning", iconKey: "matplotlib", level: "Experienced" },
+      { name: "Seaborn", category: "Data Science & Machine Learning", iconKey: "seaborn", level: "Experienced" },
+      { name: "Scikit-learn", category: "Data Science & Machine Learning", iconKey: "scikitlearn", level: "Experienced" },
+      { name: "Machine Learning", category: "Data Science & Machine Learning", iconKey: "ml", level: "Experienced" },
 
       // AI & Generative AI
       { name: "Generative AI", category: "AI & Generative AI", iconKey: "genai", level: "Learning" },
@@ -212,7 +213,7 @@ export const portfolioData = {
       domainLabel: "Computer Vision / Machine Learning",
       technologies: ["Python", "Computer Vision", "Machine Learning", "NumPy", "Scikit-learn"],
       // Add your screenshot to `public/images/projects/3d-print-failure.png` and set `image` below:
-      image: "",
+      image: "public/images/projects/3d-print-failure.png",
       liveUrl: "", // Add your live demo URL here when deployed
       githubUrl: "", // Add your GitHub repository URL here
       status: "In Progress", // "Completed" | "In Progress" | "Concept"
@@ -228,6 +229,31 @@ export const portfolioData = {
         "Designed around a modular vision pipeline separating frame ingestion, feature extraction, and failure classification so models can be iteratively retrained on custom print datasets.",
     },
     {
+      slug: "AgriSmart - Smart Agriculture Monitoring System",
+      title: "AgriSmart - Smart Agriculture Monitoring System",
+      subtitle: "AI powered Agriculture Recommendation System",
+      description:
+        "An AI-powered agriculture recommendation system that provides farmers with real-time insights and recommendations for optimizing crop yield, soil health, and resource management.",
+      category: "AI / Machine Learning, AWS",
+      secondaryCategories: [],
+      domainLabel: "AI / Machine Learning",
+      technologies: ["AWS", "scikit-learn", "ai-agent", "React", "Next.js", "Tailwind CSS", "Node.js", "MongoDB"],
+      // Add your screenshot to `public/images/projects/recipe-planner.png` and set `image` below:
+      image: "public/images/projects/AgriSmart.png",
+      liveUrl: "https://sevo1yw52m.execute-api.ap-south-1.amazonaws.com/", // Add your live demo URL here when deployed
+      githubUrl: "https://github.com/praveengupta014/AgriSmart", // Add your GitHub repository URL here
+      status: "In Progress", // "Completed" | "In Progress" | "Concept"
+      featured: true,
+      accentTheme: "cyan",
+      features: [
+        "Structured recipe library with tags, prep time, and ingredient scaling",
+        "Interactive weekly meal calendar for breakfast, lunch, and dinner planning",
+        "Responsive layout designed for both desktop planning and kitchen mobile use",
+      ],
+      architectureNotes:
+        "Built with a component-driven frontend and RESTful backend data model separating recipes, meal slots, and normalized ingredient items.",
+    },    
+    {
       slug: "recipe-organizer-meal-planner",
       title: "Recipe Organizer & Smart Meal Planning Platform",
       subtitle: "Full-Stack Web Application",
@@ -238,73 +264,73 @@ export const portfolioData = {
       domainLabel: "Full-Stack Web Development",
       technologies: ["React", "Next.js", "Tailwind CSS", "Node.js", "MongoDB"],
       // Add your screenshot to `public/images/projects/recipe-planner.png` and set `image` below:
-      image: "",
-      liveUrl: "", // Add your live demo URL here when deployed
-      githubUrl: "", // Add your GitHub repository URL here
+      image: "public/images/projects/recipe-planner.png",
+      liveUrl: "https://recipeorganizer-hflm.vercel.app/", // Add your live demo URL here when deployed
+      githubUrl: "https://github.com/Shreyal16/recipe_organizer", // Add your GitHub repository URL here
       status: "In Progress", // "Completed" | "In Progress" | "Concept"
       featured: true,
       accentTheme: "cyan",
       features: [
         "Structured recipe library with tags, prep time, and ingredient scaling",
         "Interactive weekly meal calendar for breakfast, lunch, and dinner planning",
-        "Automated grocery list aggregation across planned meals",
         "Responsive layout designed for both desktop planning and kitchen mobile use",
       ],
       architectureNotes:
         "Built with a component-driven frontend and RESTful backend data model separating recipes, meal slots, and normalized ingredient items.",
     },
-    {
-      slug: "enterprise-ai-knowledge-assistant",
-      title: "Enterprise AI Knowledge Assistant",
-      subtitle: "Retrieval-Augmented Generation (RAG) System",
-      description:
-        "A RAG-powered assistant engineered to index internal technical documentation and answer complex queries with grounded, context-aware responses and source traceability.",
-      category: "AI / Machine Learning",
-      secondaryCategories: ["Web Development"],
-      domainLabel: "AI / Generative AI",
-      technologies: ["Python", "RAG", "Large Language Models", "Generative AI", "REST APIs"],
-      // Add your screenshot to `public/images/projects/enterprise-ai-assistant.png` and set `image` below:
-      image: "",
-      liveUrl: "", // Add your live demo URL here when deployed
-      githubUrl: "", // Add your GitHub repository URL here
-      status: "Concept", // "Completed" | "In Progress" | "Concept"
-      featured: true,
-      accentTheme: "violet",
-      features: [
-        "Document chunking and semantic retrieval pipeline for internal knowledge bases",
-        "Grounded response generation designed to minimize hallucination",
-        "Source citation tracking so users can verify answers against original docs",
-        "Modular prompt and retriever configuration for domain adaptation",
-      ],
-      architectureNotes:
-        "Structured as a two-stage retrieve-and-synthesize architecture decoupling document ingestion/indexing from the conversational query interface.",
-    },
-    {
-      slug: "smart-solar-panel-cleaning-robot",
-      title: "Smart Solar Panel Cleaning Robot",
-      subtitle: "IoT & Embedded Robotics System",
-      description:
-        "An automated rooftop solar panel cleaning prototype combining embedded control logic and environmental sensors to maintain photovoltaic efficiency with minimal manual intervention.",
-      category: "Other",
-      secondaryCategories: [],
-      domainLabel: "IoT / Robotics",
-      technologies: ["Embedded Systems", "Sensors", "Automation", "Hardware Control"],
-      // Add your screenshot to `public/images/projects/solar-cleaning-robot.png` and set `image` below:
-      image: "",
-      liveUrl: "", // Add your live demo URL here when deployed
-      githubUrl: "", // Add your GitHub repository URL here
-      status: "In Progress", // "Completed" | "In Progress" | "Concept"
-      featured: false,
-      accentTheme: "cyan",
-      features: [
-        "Sensor-guided edge detection to keep the unit safely aligned on panel arrays",
-        "Automated cleaning cycle scheduling and motor control logic",
-        "Water-efficient / dry-brush mechanism tailored for rooftop maintenance",
-        "Modular hardware assembly for straightforward servicing and testing",
-      ],
-      architectureNotes:
-        "Integrates microcontroller-based motor actuation with boundary sensors to coordinate autonomous traversal across inclined solar surfaces.",
-    },
+
+    // {
+    //   slug: "enterprise-ai-knowledge-assistant",
+    //   title: "Enterprise AI Knowledge Assistant",
+    //   subtitle: "Retrieval-Augmented Generation (RAG) System",
+    //   description:
+    //     "A RAG-powered assistant engineered to index internal technical documentation and answer complex queries with grounded, context-aware responses and source traceability.",
+    //   category: "AI / Machine Learning",
+    //   secondaryCategories: ["Web Development"],
+    //   domainLabel: "AI / Generative AI",
+    //   technologies: ["Python", "RAG", "Large Language Models", "Generative AI", "REST APIs"],
+    //   // Add your screenshot to `public/images/projects/enterprise-ai-assistant.png` and set `image` below:
+    //   image: "",
+    //   liveUrl: "", // Add your live demo URL here when deployed
+    //   githubUrl: "", // Add your GitHub repository URL here
+    //   status: "Concept", // "Completed" | "In Progress" | "Concept"
+    //   featured: true,
+    //   accentTheme: "violet",
+    //   features: [
+    //     "Document chunking and semantic retrieval pipeline for internal knowledge bases",
+    //     "Grounded response generation designed to minimize hallucination",
+    //     "Source citation tracking so users can verify answers against original docs",
+    //     "Modular prompt and retriever configuration for domain adaptation",
+    //   ],
+    //   architectureNotes:
+    //     "Structured as a two-stage retrieve-and-synthesize architecture decoupling document ingestion/indexing from the conversational query interface.",
+    // },
+    // {
+    //   slug: "smart-solar-panel-cleaning-robot",
+    //   title: "Smart Solar Panel Cleaning Robot",
+    //   subtitle: "IoT & Embedded Robotics System",
+    //   description:
+    //     "An automated rooftop solar panel cleaning prototype combining embedded control logic and environmental sensors to maintain photovoltaic efficiency with minimal manual intervention.",
+    //   category: "Other",
+    //   secondaryCategories: [],
+    //   domainLabel: "IoT / Robotics",
+    //   technologies: ["Embedded Systems", "Sensors", "Automation", "Hardware Control"],
+    //   // Add your screenshot to `public/images/projects/solar-cleaning-robot.png` and set `image` below:
+    //   image: "",
+    //   liveUrl: "", // Add your live demo URL here when deployed
+    //   githubUrl: "", // Add your GitHub repository URL here
+    //   status: "In Progress", // "Completed" | "In Progress" | "Concept"
+    //   featured: false,
+    //   accentTheme: "cyan",
+    //   features: [
+    //     "Sensor-guided edge detection to keep the unit safely aligned on panel arrays",
+    //     "Automated cleaning cycle scheduling and motor control logic",
+    //     "Water-efficient / dry-brush mechanism tailored for rooftop maintenance",
+    //     "Modular hardware assembly for straightforward servicing and testing",
+    //   ],
+    //   architectureNotes:
+    //     "Integrates microcontroller-based motor actuation with boundary sensors to coordinate autonomous traversal across inclined solar surfaces.",
+    // },
   ],
 
   // --------------------------------------------------------------------------
