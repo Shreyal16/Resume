@@ -216,7 +216,7 @@ export const portfolioData = {
       image: "/images/projects/3d-print-failure.png",
       liveUrl: "", // Add your live demo URL here when deployed
       githubUrl: "", // Add your GitHub repository URL here
-      status: "In Progress", // "Completed" | "In Progress" | "Concept"
+      status: "Completed", // "Completed" | "In Progress" | "Concept"
       featured: true,
       accentTheme: "violet",
       features: [
@@ -242,7 +242,7 @@ export const portfolioData = {
       image: "/images/projects/AgriSmart.png",
       liveUrl: "https://sevo1yw52m.execute-api.ap-south-1.amazonaws.com/", // Add your live demo URL here when deployed
       githubUrl: "https://github.com/praveengupta014/AgriSmart", // Add your GitHub repository URL here
-      status: "In Progress", // "Completed" | "In Progress" | "Concept"
+      status: "Completed", // "Completed" | "In Progress" | "Concept"
       featured: true,
       accentTheme: "cyan",
       features: [
@@ -267,7 +267,7 @@ export const portfolioData = {
       image: "/images/projects/recipe-planner.png",
       liveUrl: "https://recipeorganizer-hflm.vercel.app/", // Add your live demo URL here when deployed
       githubUrl: "https://github.com/Shreyal16/recipe_organizer", // Add your GitHub repository URL here
-      status: "In Progress", // "Completed" | "In Progress" | "Concept"
+      status: "Completed", // "Completed" | "In Progress" | "Concept"
       featured: true,
       accentTheme: "cyan",
       features: [
