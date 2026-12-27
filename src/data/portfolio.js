@@ -213,7 +213,7 @@ export const portfolioData = {
       domainLabel: "Computer Vision / Machine Learning",
       technologies: ["Python", "Computer Vision", "Machine Learning", "NumPy", "Scikit-learn"],
       // Add your screenshot to `public/images/projects/3d-print-failure.png` and set `image` below:
-      image: "public/images/projects/3d-print-failure.png",
+      image: "/images/projects/3d-print-failure.png",
       liveUrl: "", // Add your live demo URL here when deployed
       githubUrl: "", // Add your GitHub repository URL here
       status: "In Progress", // "Completed" | "In Progress" | "Concept"
@@ -239,7 +239,7 @@ export const portfolioData = {
       domainLabel: "AI / Machine Learning",
       technologies: ["AWS", "scikit-learn", "ai-agent", "React", "Next.js", "Tailwind CSS", "Node.js", "MongoDB"],
       // Add your screenshot to `public/images/projects/recipe-planner.png` and set `image` below:
-      image: "public/images/projects/AgriSmart.png",
+      image: "/images/projects/AgriSmart.png",
       liveUrl: "https://sevo1yw52m.execute-api.ap-south-1.amazonaws.com/", // Add your live demo URL here when deployed
       githubUrl: "https://github.com/praveengupta014/AgriSmart", // Add your GitHub repository URL here
       status: "In Progress", // "Completed" | "In Progress" | "Concept"
@@ -264,7 +264,7 @@ export const portfolioData = {
       domainLabel: "Full-Stack Web Development",
       technologies: ["React", "Next.js", "Tailwind CSS", "Node.js", "MongoDB"],
       // Add your screenshot to `public/images/projects/recipe-planner.png` and set `image` below:
-      image: "public/images/projects/recipe-planner.png",
+      image: "/images/projects/recipe-planner.png",
       liveUrl: "https://recipeorganizer-hflm.vercel.app/", // Add your live demo URL here when deployed
       githubUrl: "https://github.com/Shreyal16/recipe_organizer", // Add your GitHub repository URL here
       status: "In Progress", // "Completed" | "In Progress" | "Concept"
